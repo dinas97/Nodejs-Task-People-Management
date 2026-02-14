@@ -1,0 +1,15 @@
+{
+  "name": "nodejs-task-1",
+  "version": "1.0.0",
+  "description": "First Node.js task",
+  "license": "ISC",
+  "author": "DINA SABA",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "yargs": "^18.0.0"
+  }
+}
